@@ -1,0 +1,103 @@
+# ───────────────────────────────
+# Node.js / Backend
+# ───────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+logs
+*.log
+logs/*
+debug.log*
+error.log*
+
+# Build outputs
+dist/
+build/
+coverage/
+.cache/
+.temp/
+tmp/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ───────────────────────────────
+# Frontend (React / Vite / Next.js etc.)
+# ───────────────────────────────
+# dependencies
+frontend/node_modules/
+# build output
+frontend/dist/
+frontend/build/
+# local env files
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Vite / React cache
+frontend/.vite/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/.turbo/
+frontend/.vercel/
+frontend/.nuxt/
+frontend/out/
+
+# ───────────────────────────────
+# Backend (Express / Nest / etc.)
+# ───────────────────────────────
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/.env.*.local
+backend/dist/
+backend/build/
+backend/coverage/
+
+# ───────────────────────────────
+# Miscellaneous
+# ───────────────────────────────
+*.bak
+*.tmp
+*.temp
+*.orig
+*.log
+*.tgz
+*.zip
+
+# Local database / uploads (if any)
+uploads/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# ───────────────────────────────
+# TypeScript
+# ───────────────────────────────
+*.tsbuildinfo
+
+# ───────────────────────────────
+# Lock files (optional, if using pnpm only)
+# ───────────────────────────────
+# Uncomment if you use pnpm only
+# package-lock.json
+# yarn.lock
